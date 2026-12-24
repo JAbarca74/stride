@@ -56,9 +56,9 @@ ibkr = ["ib_async>=2.1.0"]
 dev = [
     "pytest>=9.2.0",
     "pytest-cov>=7.1.0",
-    "pytest-xdist>=3.8.0",
-    "ruff>=0.17.5",
-    "mypy>=2.4.1",
+    "pytest-xdist>=3.9.0",
+    "ruff>=0.17.8",
+    "mypy>=2.5.0",
     "pandas-stubs",
     "hypothesis",
     "types-PyYAML",
